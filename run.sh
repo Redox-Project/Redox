@@ -1,0 +1,1 @@
+python -u main.py  --rank=$1 --world-size=3 --gpu=0 --workers=4  --dist-url=tcp://172.16.1.33:9087 --dataset=imagenet --file-nums=1281167 --label-classess=1000 --arch=resnet50 --batch-size=128 --chunk-size=64 --cache-ratio=1
